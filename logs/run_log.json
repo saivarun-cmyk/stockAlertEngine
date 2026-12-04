@@ -1,15 +1,5 @@
 [
   {
-    "run_id": "20261016_005608",
-    "timestamp_ist": "2026-10-16T00:56:08.052686+05:30",
-    "stocks_scanned": 0,
-    "alerts_sent": 0,
-    "alerts": [],
-    "email_status": "skipped_market_closed",
-    "errors": [],
-    "market_open": false
-  },
-  {
     "run_id": "20261016_040826",
     "timestamp_ist": "2026-10-16T04:08:26.506267+05:30",
     "stocks_scanned": 0,
@@ -2768,5 +2758,45 @@
     "email_status": "skipped_market_closed",
     "errors": [],
     "market_open": false
+  },
+  {
+    "run_id": "20261204_135432",
+    "timestamp_ist": "2026-12-04T13:54:39.725115+05:30",
+    "stocks_scanned": 40,
+    "alerts_sent": 3,
+    "alerts": [
+      {
+        "stock": "Tata Steel",
+        "symbol": "TATASTEEL.NS",
+        "sector": "Metals",
+        "type": "BREAKOUT",
+        "close": 160.7100067138672,
+        "ema20": 160.53092366547554,
+        "candle_time": "2026-12-04 13:30:00+05:30"
+      },
+      {
+        "stock": "Hindalco",
+        "symbol": "HINDALCO.NS",
+        "sector": "Metals",
+        "type": "BREAKOUT",
+        "close": 910.0,
+        "ema20": 908.7461382083994,
+        "candle_time": "2026-12-04 13:30:00+05:30"
+      },
+      {
+        "stock": "Cummins India",
+        "symbol": "CUMMINSIND.NS",
+        "sector": "Capital Goods",
+        "type": "BREAKOUT",
+        "close": 4323.39990234375,
+        "ema20": 4318.076598859919,
+        "candle_time": "2026-12-04 13:30:00+05:30"
+      }
+    ],
+    "email_status": "both_failed",
+    "errors": [
+      "fetch_failed:LTM"
+    ],
+    "market_open": true
   }
 ]
