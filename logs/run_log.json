@@ -1,15 +1,5 @@
 [
   {
-    "run_id": "20261018_112729",
-    "timestamp_ist": "2026-10-18T11:27:29.989038+05:30",
-    "stocks_scanned": 0,
-    "alerts_sent": 0,
-    "alerts": [],
-    "email_status": "skipped_market_closed",
-    "errors": [],
-    "market_open": false
-  },
-  {
     "run_id": "20261018_162315",
     "timestamp_ist": "2026-10-18T16:23:15.410122+05:30",
     "stocks_scanned": 0,
@@ -2720,5 +2710,27 @@
     "email_status": "skipped_market_closed",
     "errors": [],
     "market_open": false
+  },
+  {
+    "run_id": "20261211_150946",
+    "timestamp_ist": "2026-12-11T15:09:56.876171+05:30",
+    "stocks_scanned": 40,
+    "alerts_sent": 1,
+    "alerts": [
+      {
+        "stock": "BHEL",
+        "symbol": "BHEL.NS",
+        "sector": "Capital Goods",
+        "type": "BREAKDOWN",
+        "close": 429.8999938964844,
+        "ema20": 430.43916495483825,
+        "candle_time": "2026-12-11 15:00:00+05:30"
+      }
+    ],
+    "email_status": "both_failed",
+    "errors": [
+      "fetch_failed:LTM"
+    ],
+    "market_open": true
   }
 ]
