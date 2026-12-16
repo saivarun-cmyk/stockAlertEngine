@@ -1,36 +1,5 @@
 [
   {
-    "run_id": "20261019_101549",
-    "timestamp_ist": "2026-10-19T10:16:05.977340+05:30",
-    "stocks_scanned": 40,
-    "alerts_sent": 2,
-    "alerts": [
-      {
-        "stock": "BSE",
-        "symbol": "BSE.NS",
-        "sector": "Finance",
-        "type": "BREAKOUT",
-        "close": 3366.5,
-        "ema20": 3366.176592348056,
-        "candle_time": "2026-10-19 10:00:00+05:30"
-      },
-      {
-        "stock": "Bajaj Finance",
-        "symbol": "BAJFINANCE.NS",
-        "sector": "Finance",
-        "type": "BREAKDOWN",
-        "close": 973.1500244140625,
-        "ema20": 973.9927599976593,
-        "candle_time": "2026-10-19 10:00:00+05:30"
-      }
-    ],
-    "email_status": "both_failed",
-    "errors": [
-      "fetch_failed:LTM"
-    ],
-    "market_open": true
-  },
-  {
     "run_id": "20261019_160813",
     "timestamp_ist": "2026-10-19T16:08:13.382301+05:30",
     "stocks_scanned": 0,
@@ -2746,6 +2715,100 @@
         "close": 318.29998779296875,
         "ema20": 319.27876653935266,
         "candle_time": "2026-12-15 13:30:00+05:30"
+      }
+    ],
+    "email_status": "both_failed",
+    "errors": [
+      "fetch_failed:LTM"
+    ],
+    "market_open": true
+  },
+  {
+    "run_id": "20261216_092351",
+    "timestamp_ist": "2026-12-16T09:23:58.399867+05:30",
+    "stocks_scanned": 40,
+    "alerts_sent": 9,
+    "alerts": [
+      {
+        "stock": "Hero Motocorp",
+        "symbol": "HEROMOTOCO.NS",
+        "sector": "Automobile",
+        "type": "BREAKDOWN",
+        "close": 5325.0,
+        "ema20": 5327.73361966039,
+        "candle_time": "2026-12-16 09:00:00+05:30"
+      },
+      {
+        "stock": "KPIT Technology",
+        "symbol": "KPITTECH.NS",
+        "sector": "IT",
+        "type": "BREAKDOWN",
+        "close": 538.4000244140625,
+        "ema20": 546.9341249757143,
+        "candle_time": "2026-12-16 09:00:00+05:30"
+      },
+      {
+        "stock": "Maruti",
+        "symbol": "MARUTI.NS",
+        "sector": "Automobile",
+        "type": "BREAKOUT",
+        "close": 13679.0,
+        "ema20": 13678.203569231146,
+        "candle_time": "2026-12-16 09:00:00+05:30"
+      },
+      {
+        "stock": "Tata Steel",
+        "symbol": "TATASTEEL.NS",
+        "sector": "Metals",
+        "type": "BREAKOUT",
+        "close": 161.89999389648438,
+        "ema20": 161.09259120530666,
+        "candle_time": "2026-12-16 09:00:00+05:30"
+      },
+      {
+        "stock": "ABB",
+        "symbol": "ABB.NS",
+        "sector": "Capital Goods",
+        "type": "BREAKOUT",
+        "close": 7584.5,
+        "ema20": 7458.517500753873,
+        "candle_time": "2026-12-16 09:00:00+05:30"
+      },
+      {
+        "stock": "Trent",
+        "symbol": "TRENT.NS",
+        "sector": "Retail",
+        "type": "BREAKDOWN",
+        "close": 3152.60009765625,
+        "ema20": 3173.769984136238,
+        "candle_time": "2026-12-16 09:00:00+05:30"
+      },
+      {
+        "stock": "ICICI Bank",
+        "symbol": "ICICIBANK.NS",
+        "sector": "Banking",
+        "type": "BREAKDOWN",
+        "close": 1652.800048828125,
+        "ema20": 1667.4693161681157,
+        "candle_time": "2026-12-16 09:00:00+05:30"
+      },
+      {
+        "stock": "Lupin",
+        "symbol": "LUPIN.NS",
+        "sector": "Pharma",
+        "type": "BREAKDOWN",
+        "close": 2094.10009765625,
+        "ema20": 2101.2184353985494,
+        "candle_time": "2026-12-16 09:00:00+05:30"
+      },
+      {
+        "stock": "NIFTY 50",
+        "symbol": "^NSEI",
+        "sector": "Index",
+        "type": "BREAKDOWN",
+        "close": 25842.150390625,
+        "ema20": 25900.861848245197,
+        "candle_time": "2026-12-16 09:00:00+05:30"
       }
     ],
     "email_status": "both_failed",
