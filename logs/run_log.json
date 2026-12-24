@@ -1,15 +1,5 @@
 [
   {
-    "run_id": "20261025_151046",
-    "timestamp_ist": "2026-10-25T15:10:46.304924+05:30",
-    "stocks_scanned": 0,
-    "alerts_sent": 0,
-    "alerts": [],
-    "email_status": "skipped_market_closed",
-    "errors": [],
-    "market_open": false
-  },
-  {
     "run_id": "20261025_192644",
     "timestamp_ist": "2026-10-25T19:26:44.329095+05:30",
     "stocks_scanned": 0,
@@ -2768,5 +2758,54 @@
     "email_status": "skipped_market_closed",
     "errors": [],
     "market_open": false
+  },
+  {
+    "run_id": "20261224_153024",
+    "timestamp_ist": "2026-12-24T15:30:40.588209+05:30",
+    "stocks_scanned": 40,
+    "alerts_sent": 4,
+    "alerts": [
+      {
+        "stock": "SHRIRAM Finance",
+        "symbol": "SHRIRAMFIN.NS",
+        "sector": "Finance",
+        "type": "BREAKOUT",
+        "close": 871.5,
+        "ema20": 870.5770367757518,
+        "candle_time": "2026-12-24 15:15:00+05:30"
+      },
+      {
+        "stock": "Kaynes",
+        "symbol": "KAYNES.NS",
+        "sector": "Electronics",
+        "type": "BREAKOUT",
+        "close": 2694.0,
+        "ema20": 2689.754056047473,
+        "candle_time": "2026-12-24 15:15:00+05:30"
+      },
+      {
+        "stock": "Hindalco",
+        "symbol": "HINDALCO.NS",
+        "sector": "Metals",
+        "type": "BREAKOUT",
+        "close": 920.0,
+        "ema20": 919.172190453684,
+        "candle_time": "2026-12-24 15:15:00+05:30"
+      },
+      {
+        "stock": "ICICI Bank",
+        "symbol": "ICICIBANK.NS",
+        "sector": "Banking",
+        "type": "BREAKDOWN",
+        "close": 1629.0999755859375,
+        "ema20": 1630.4938226703541,
+        "candle_time": "2026-12-24 15:15:00+05:30"
+      }
+    ],
+    "email_status": "both_failed",
+    "errors": [
+      "fetch_failed:LTM"
+    ],
+    "market_open": true
   }
 ]
