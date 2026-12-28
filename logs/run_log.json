@@ -1,27 +1,5 @@
 [
   {
-    "run_id": "20261028_133952",
-    "timestamp_ist": "2026-10-28T13:39:59.812814+05:30",
-    "stocks_scanned": 40,
-    "alerts_sent": 1,
-    "alerts": [
-      {
-        "stock": "SHRIRAM Finance",
-        "symbol": "SHRIRAMFIN.NS",
-        "sector": "Finance",
-        "type": "BREAKOUT",
-        "close": 829.5499877929688,
-        "ema20": 828.2870107628823,
-        "candle_time": "2026-10-28 13:30:00+05:30"
-      }
-    ],
-    "email_status": "both_failed",
-    "errors": [
-      "fetch_failed:LTM"
-    ],
-    "market_open": true
-  },
-  {
     "run_id": "20261028_203852",
     "timestamp_ist": "2026-10-28T20:38:52.230939+05:30",
     "stocks_scanned": 0,
@@ -2762,6 +2740,16 @@
   {
     "run_id": "20261228_023500",
     "timestamp_ist": "2026-12-28T02:35:00.150441+05:30",
+    "stocks_scanned": 0,
+    "alerts_sent": 0,
+    "alerts": [],
+    "email_status": "skipped_market_closed",
+    "errors": [],
+    "market_open": false
+  },
+  {
+    "run_id": "20261228_064319",
+    "timestamp_ist": "2026-12-28T06:43:19.081063+05:30",
     "stocks_scanned": 0,
     "alerts_sent": 0,
     "alerts": [],
