@@ -1,15 +1,5 @@
 [
   {
-    "run_id": "20261028_203852",
-    "timestamp_ist": "2026-10-28T20:38:52.230939+05:30",
-    "stocks_scanned": 0,
-    "alerts_sent": 0,
-    "alerts": [],
-    "email_status": "skipped_market_closed",
-    "errors": [],
-    "market_open": false
-  },
-  {
     "run_id": "20261029_014838",
     "timestamp_ist": "2026-10-29T01:48:38.541312+05:30",
     "stocks_scanned": 0,
@@ -2756,5 +2746,27 @@
     "email_status": "skipped_market_closed",
     "errors": [],
     "market_open": false
+  },
+  {
+    "run_id": "20261228_134922",
+    "timestamp_ist": "2026-12-28T13:49:28.138725+05:30",
+    "stocks_scanned": 40,
+    "alerts_sent": 1,
+    "alerts": [
+      {
+        "stock": "BSE",
+        "symbol": "BSE.NS",
+        "sector": "Finance",
+        "type": "BREAKOUT",
+        "close": 4239.5,
+        "ema20": 4236.4363531566805,
+        "candle_time": "2026-12-28 13:45:00+05:30"
+      }
+    ],
+    "email_status": "both_failed",
+    "errors": [
+      "fetch_failed:LTM"
+    ],
+    "market_open": true
   }
 ]
