@@ -1,15 +1,5 @@
 [
   {
-    "run_id": "20261031_023555",
-    "timestamp_ist": "2026-10-31T02:35:55.915197+05:30",
-    "stocks_scanned": 0,
-    "alerts_sent": 0,
-    "alerts": [],
-    "email_status": "skipped_market_closed",
-    "errors": [],
-    "market_open": false
-  },
-  {
     "run_id": "20261031_061833",
     "timestamp_ist": "2026-10-31T06:18:33.293602+05:30",
     "stocks_scanned": 0,
@@ -2975,5 +2965,27 @@
     "email_status": "skipped_market_closed",
     "errors": [],
     "market_open": false
+  },
+  {
+    "run_id": "20261231_120056",
+    "timestamp_ist": "2026-12-31T12:01:02.531612+05:30",
+    "stocks_scanned": 40,
+    "alerts_sent": 1,
+    "alerts": [
+      {
+        "stock": "Hero Motocorp",
+        "symbol": "HEROMOTOCO.NS",
+        "sector": "Automobile",
+        "type": "BREAKDOWN",
+        "close": 5258.0,
+        "ema20": 5258.26255747944,
+        "candle_time": "2026-12-31 11:45:00+05:30"
+      }
+    ],
+    "email_status": "both_failed",
+    "errors": [
+      "fetch_failed:LTM"
+    ],
+    "market_open": true
   }
 ]
