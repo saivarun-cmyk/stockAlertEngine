@@ -1,15 +1,5 @@
 [
   {
-    "run_id": "20261031_185947",
-    "timestamp_ist": "2026-10-31T18:59:47.124869+05:30",
-    "stocks_scanned": 0,
-    "alerts_sent": 0,
-    "alerts": [],
-    "email_status": "skipped_market_closed",
-    "errors": [],
-    "market_open": false
-  },
-  {
     "run_id": "20261031_232409",
     "timestamp_ist": "2026-10-31T23:24:09.286653+05:30",
     "stocks_scanned": 0,
@@ -2981,6 +2971,16 @@
   {
     "run_id": "20270101_024751",
     "timestamp_ist": "2027-01-01T02:47:51.200570+05:30",
+    "stocks_scanned": 0,
+    "alerts_sent": 0,
+    "alerts": [],
+    "email_status": "skipped_market_closed",
+    "errors": [],
+    "market_open": false
+  },
+  {
+    "run_id": "20270101_073137",
+    "timestamp_ist": "2027-01-01T07:31:37.599122+05:30",
     "stocks_scanned": 0,
     "alerts_sent": 0,
     "alerts": [],
